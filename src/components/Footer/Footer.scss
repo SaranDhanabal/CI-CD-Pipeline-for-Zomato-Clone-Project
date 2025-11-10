@@ -58,15 +58,15 @@
         align-items: center;
 
         select {
-          border: 1px solid gray;
-          border-radius: 5px;
-          background-color: white;
-          color: black;
-          font-size: 14px;
-          color: black;
-          outline: none;
-          scroll-behavior: smooth;
-          padding: 10px 12px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  background-color: white;
+  color: black;
+  font-size: 14px;
+  outline: none;
+  scroll-behavior: smooth;
+  padding: 10px 12px;
+}
 
           option {
             background-color: white;
